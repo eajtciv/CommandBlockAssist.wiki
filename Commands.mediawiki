@@ -1,0 +1,10 @@
+=== コマンド一覧 ===
+====== Permission: COMMANDBLOCKASSIST.COMMAND ======
+
+{|
+|/CommandBlockAssist Reload
+|コンフィグ読み込み。
+|-
+|/CommandBlockAssist PlaceMode (on ・ off ・ unset)
+|設置モード変更
+|}
