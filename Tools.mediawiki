@@ -1,20 +1,20 @@
-=== SetBlock入力支援ツール(ダイヤ桑) ===
+=== ダイヤ鍬 - SetBlock ===
 ;Permission: COMMANDBLOCKASSIST.SETBLOCK
 
 {|
 !colspan="2"|通常モード
 |-
 |左(ブロック)クリック
-|ブロック選択
+|ブロック選択 
 |-
 |左(空気)クリック+Shift
 |選択のクリア
 |-
 |右(ブロック)クリック
-|SetBlock出力
+|SetBlock設置
 |-
 |右(ブロック)クリック+Shift
-|SetBlock設置
+|SetBlock出力
 |-
 |右(空気)クリック
 |範囲・通常 モード切替
@@ -49,7 +49,7 @@
 |操作の巻き戻し
 |}
 
-=== TP入力支援ツール(金桑) ===
+=== 金鍬 - TP ===
 ;Permission: COMMANDBLOCKASSIST.TP
 {|
 |左クリック
@@ -59,10 +59,10 @@
 |選択のクリア
 |-
 |右(ブロック)クリック
-|TP出力
+|TP設置
 |-
 |右(ブロック)クリック+Shift
-|TP設置
+|TP出力
 |-
 |右(空気)クリック+Shift
 |記録した座標へテレポート
@@ -71,7 +71,7 @@
 |座標の詳細・通常モード切替
 |}
 
-=== CommandBlockコピー支援ツール(鉄桑) ===
+=== 鉄鍬 - CommandBlockコピー&ペースト ===
 ;Permission: COMMANDBLOCKASSIST.COPY
 {|
 |右(ブロック)クリック
@@ -81,26 +81,26 @@
 |コマンドを記録
 |-
 |右(ブロック)クリック+Shift
-|コマンドを出力
+|コマンドを貼り付け
 |-
 |左(ブロック)クリック
 |破壊(中有りコマンドブロックは、ダブルクリック)
 |}
 
-=== Give入力支援ツール(石桑) ===
+=== 石鍬 - Give ===
 ;Permission: COMMANDBLOCKASSIST.GIVE
 {|
 |左クリック
 |アイテム選択
 |-
 |右クリック
-|Give出力
+|Give設置
 |-
 |右クリック+Shift
-|Give設置
+|Give出力
 |}
 
-=== コマンド置き換え支援ツール(木桑) ===
+=== 木鍬　- コマンド置き換え ===
 ;Permission: COMMANDBLOCKASSIST.REPLACE
 {|
 |チャット入力
